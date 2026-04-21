@@ -3,6 +3,7 @@ target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
+src/main/resources/application.properties
 
 ### STS ###
 .apt_generated
@@ -38,3 +39,5 @@ application-*.yml
 .env
 *.jks
 *.p12
+*~
+*.swp
